@@ -1,7 +1,10 @@
-##                  BREKKKORE 
-
 
 <div align="center">
+
+  <!-- BANNER -->
+  <img src="https://i.pinimg.com/736x/37/20/2d/37202d8fe27c51c6d402c8423a9485ee.jpg" width="100%" alt="Banner do perfil">
+
+  <br><br>
 
   <h1>Olá! Eu sou desenvolvedor em formação 👨‍💻</h1>
 
@@ -16,7 +19,7 @@
 
   <h2>🚀 Tecnologias e ferramentas</h2>
 
-  <img src="https://skillicons.dev/icons?i=python,html,css,js,mysql,bootstrap,streamlit&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,html,css,js,mysql,bootstrap&theme=dark">
 
   <h2>💻 Habilidades</h2>
 
@@ -27,21 +30,22 @@
     <br>
     Desenvolvimento de interfaces responsivas com Bootstrap;
     <br>
-    Modelagem, criação e gerenciamento de bancos de dados SQL.
+    Modelagem e gerenciamento de bancos de dados SQL.
   </p>
 
   <h2>📚 Atualmente estudando</h2>
 
-  <img src="https://skillicons.dev/icons?i=python,js,sql&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,js,mysql&theme=dark">
 
-  <h2>🎯 Objetivo</h2>
+  <br><br>
 
-  <p>
-    Evoluir constantemente como desenvolvedor,
-    adquirir experiência prática e transformar ideias em projetos reais.
-  </p>
-
-  <h3>🚀 Sempre aprendendo, praticando e evoluindo!</h3>
+  <h3>🎯 Sempre aprendendo, praticando e evoluindo! 🚀</h3>
 
 </div>
 
+<!-- CONTATO NO CANTO INFERIOR ESQUERDO -->
+<div align="left">
+  <a href="mailto:Alves02kauan@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" width="35" alt="Gmail">
+  </a>
+</div>
